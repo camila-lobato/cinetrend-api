@@ -1,0 +1,12 @@
+﻿@model List<CineTrends.Models.Movie>
+
+<h1>🔥 Filmes Populares</h1>
+
+<div class="grid">
+
+    @foreach (var filme in Model)
+    {
+        @await Html.PartialAsync("_MovieCard", filme)
+    }
+
+</div>
